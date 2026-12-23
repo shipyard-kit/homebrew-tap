@@ -1,8 +1,8 @@
 cask "xconnect" do
   version "1.2.1"
-  sha256 "c0b46a35e9cf7a44d038e631aad5105fcd431ebf301494eb1fd66bdac37f403c"
+  sha256 "5746071c509ea32e8ca83c38cf4036238140ff034ae23ac0f02f9c9f4f68ee2d"
 
-  url "https://dl.svc.plus/releases/xconnect/v1.2.1-43/xconnect.dmg"
+  url "https://dl.svc.plus/releases/xconnect/latest-51028121312-bb4d08d/xconnect.dmg"
   name "XConnect-APP"
   desc "Cross-platform secure connectivity and workspace client"
   homepage "https://github.com/shipyard-products/xconnect-app"
