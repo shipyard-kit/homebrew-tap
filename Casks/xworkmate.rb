@@ -1,13 +1,18 @@
 cask "xworkmate" do
-  version "1.2.8"
-  sha256 "ec054e226f0cb7dce2c47e5601f13c27da63c97ac56ef245b59a438c4722cc52"
+  version "1.2.9"
+  sha256 "1e7b00165a9a0b72fc4e476e9465564de9e6c040463238cf85076f35b96a5c59"
 
-  url "https://dl.svc.plus/releases/xworkmate/v1.2.8/XWorkmate-1.2.8-arm64.dmg"
+  url "https://github.com/shipyard-products/xworkmate-app/releases/download/latest/XWorkmate-#{version}-x86_64.dmg"
   name "XWorkmate"
   desc "Desktop-first AI workspace shell"
   homepage "https://github.com/shipyard-products/xworkmate-app"
 
-  depends_on :macos
+  livecheck do
+    url :url
+    strategy :github_latest
+  end
+
+  depends_on macos: ">= :ventura"
 
   app "XWorkmate.app"
 
