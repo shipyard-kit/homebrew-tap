@@ -1,8 +1,8 @@
 cask "xconnect-one" do
-  version "0.1.27"
-  sha256 "1a1620e8fbd881c38bc4105d54c8bb436cbcd4f1d51b5c345e3665ed501baec9"
+  version "2026-12-31"
+  sha256 "c87f35620cf361c6e22c750b7016d479bb179f8e309d0f0987d199582c54e2a4"
 
-  url "https://dl.svc.plus/releases/xconnect-one/v0.1.27/xconnect-one-macos-arm64.dmg"
+  url "https://dl.svc.plus/releases/xconnect-one/v2026-12-31/xconnect-one-macos-arm64.dmg"
   name "XConnect-One"
   desc "Unified AI workspace CLI, desktop app, and zero-lab runtime"
   homepage "https://github.com/shipyard-products/xconnect-one"
