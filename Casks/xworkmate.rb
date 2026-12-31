@@ -1,8 +1,16 @@
 cask "xworkmate" do
-  version "1.2.9"
-  sha256 "1e7b00165a9a0b72fc4e476e9465564de9e6c040463238cf85076f35b96a5c59"
+  version "1.2.10"
+  arch arm: "arm64", intel: "x86_64"
 
-  url "https://github.com/shipyard-products/xworkmate-app/releases/download/latest/XWorkmate-#{version}-x86_64.dmg"
+  sha256 arm:   "a8b820acb996a6e99a0496d5ecd35d87afbd77c1a0948e8b55fcc2bb730f8726",
+         intel: "de30dda3d037b821e7c50a82850cf479ecfa7cd6802c1ecebcdaab39cf0669e7"
+
+  on_arm do
+    url "https://github.com/shipyard-products/xworkmate-app/releases/download/latest/XWorkmate-#{version}-arm64.dmg"
+  end
+  on_intel do
+    url "https://github.com/shipyard-products/xworkmate-app/releases/download/latest/XWorkmate-#{version}-x86_64.dmg"
+  end
   name "XWorkmate"
   desc "Desktop-first AI workspace shell"
   homepage "https://github.com/shipyard-products/xworkmate-app"
