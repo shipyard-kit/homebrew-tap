@@ -1,9 +1,9 @@
 cask "xworkmate" do
-  version "1.2.10"
+  version "1.2.11"
   arch arm: "arm64", intel: "x86_64"
 
-  sha256 arm:   "02ad49666e65955d19a113cd2a5a8837cd7604112e229cb89b504ac7b5656b54",
-         intel: "5dd75474ae1db2fb1b35ea79939f337e2b4a5c27a8fcbfa0d5329bcb0ac400f9"
+  sha256 arm:   "b05002b2fbf63c42e9b7fea75eac67138970b36d6e3283c9c909f9dc19ef04bf",
+         intel: "95d6419e8ba258e08211c37d3586a3803fd665911ad2565865e6ae34048e4605"
 
   on_arm do
     url "https://github.com/shipyard-products/xworkmate-app/releases/download/latest/XWorkmate-#{version}-arm64.dmg"
